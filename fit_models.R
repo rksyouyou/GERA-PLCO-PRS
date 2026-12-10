@@ -26,7 +26,6 @@ prepare_cohort <- function(data, seed = 123L) {
   d
 }
 
-# Code keys avoid collisions with the five-model historical numbering.
 model_formulas <- function() {
   s <- mgcv::s
   list(

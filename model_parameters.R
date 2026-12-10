@@ -1,7 +1,6 @@
 # Fixed GERA SCAM coefficients and time-spline specification.
 # The transformed coefficients are used by predict.scam.
 # Base = manuscript Model 1; PRS = Model 2; Full = full model.
-# Historical V36 keys: Base, Model3 and Full, respectively.
 scam_parameters <-
 list(Base = list(formula = "~basecolo_out", levels = list(basecolo_out = c("Normal", 
 "Aden1-2", "Aden3+", "AA")), coefficients = c(`(Intercept)` = -3.1567139530038957, 
